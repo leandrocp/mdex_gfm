@@ -13,7 +13,8 @@ Add to your `mix.exs` dependencies:
 ```elixir
 def deps do
   [
-    {:mdex_gfm, "~> 0.1"}
+    {:mdex_gfm, "~> 0.1"},
+    {:mdex_native, "~> 0.5"} # or {:mdex_pure, "~> 0.1"}
   ]
 end
 ```
