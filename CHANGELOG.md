@@ -1,9 +1,15 @@
 # Changelog
 
+## [0.3.0](https://github.com/leandrocp/mdex_gfm/compare/v0.2.0...v0.3.0) (2026-12-29)
+
 ### Breaking Changes
 
 - Require Elixir 1.16
 - mdex 0.16 needs a parser. To migrate, add `{:mdex_native, "~> 0.5"}` or `{:mdex_pure, "~> 0.1"}` to your deps.
+
+### Features
+
+- **Breaking:** Require Elixir 1.16 in [\#57](https://github.com/leandrocp/mdex_gfm/pull/57)
 
 ## [0.2.0](https://github.com/leandrocp/mdex_gfm/compare/v0.1.5...v0.2.0) (2026-01-13)
 
